@@ -1,0 +1,25 @@
+name: EXE olustur
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kutuphaneleri kur
+        run: pip install pillow pywin32 pyinstaller
+      - name: EXE derle
+        run: pyinstaller --onefile --name HizliFiyat --hidden-import win32print --hidden-import win32ui --hidden-import win32timezone etiket_servisi.py
+      - name: Paketle
+        run: |
+          New-Item paket -ItemType Directory
+          Copy-Item dist/HizliFiyat.exe, config.json, urunler.csv, OKU-BENI.md paket/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HizliFiyat-exe
+          path: paket
