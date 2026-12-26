@@ -12,9 +12,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Kutuphaneleri kur
-        run: pip install pillow pywin32 pyinstaller xlrd openpyxl
+        run: pip install pillow pywin32 pyinstaller firebirdsql
       - name: EXE derle
-        run: pyinstaller --onefile --noconsole --name HizliFiyat --icon assets/ikon.ico --add-data "assets/ikon.png;assets" --hidden-import win32print --hidden-import win32ui --hidden-import win32timezone --hidden-import xlrd --hidden-import openpyxl hizli_fiyat.py
+        run: pyinstaller --onefile --noconsole --name HizliFiyat --icon assets/ikon.ico --add-data "assets/ikon.png;assets" --hidden-import win32print --hidden-import win32ui --hidden-import win32timezone --hidden-import firebirdsql hizli_fiyat.py
       - name: Paketle
         run: |
           New-Item paket -ItemType Directory
