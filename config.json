@@ -1,0 +1,10 @@
+{
+  "port": 8765,
+  "token": "degistir",
+  "printer": "",
+  "dosya": "",
+  "sutun": { "barkod": "", "ad": "", "fiyat": "" },
+  "otomatik_yazdir": false,
+  "alt_yazi": "ŞİRİN BEBE VE İÇ GİYİM",
+  "dry_run": false
+}
