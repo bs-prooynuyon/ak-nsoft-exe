@@ -2,8 +2,11 @@
   "port": 8765,
   "token": "degistir",
   "printer": "",
-  "dosya": "",
-  "sutun": { "barkod": "", "ad": "", "fiyat": "" },
+  "fb_host": "127.0.0.1",
+  "fb_port": 3050,
+  "fb_yol": "D:\\AKINSOFT\\Wolvox8\\Database_FB\\100\\2020\\WOLVOX.FDB",
+  "fb_user": "SYSDBA",
+  "fb_pass": "masterkey",
   "otomatik_yazdir": false,
   "alt_yazi": "ŞİRİN BEBE VE İÇ GİYİM",
   "dry_run": false
