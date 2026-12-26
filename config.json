@@ -1,8 +1,0 @@
-{
-  "port": 8765,
-  "token": "degistir",
-  "printer": "",
-  "csv": "urunler.csv",
-  "dry_run": false,
-  "varsayilan_aciklama": ""
-}
